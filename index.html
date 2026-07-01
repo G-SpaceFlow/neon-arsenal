@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>霓虹武装 · 双人对决</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">N/A</span><div><b>霓虹武装</b><small>NEON ARSENAL</small></div></div>
+      <div class="round-label">第 <b id="roundNum">1</b> 回合 · 先胜 3 局</div>
+      <button id="soundBtn" class="icon-btn" aria-label="声音开关">♪</button>
+    </header>
+
+    <section class="scoreboard">
+      <div class="player-card cyan">
+        <div class="portrait">1</div><div class="player-info"><span>玩家一</span><strong id="p1Weapon">脉冲手枪</strong></div>
+        <div class="meters"><div class="health"><i id="p1Health"></i></div><div class="ultimate"><i id="p1Ult"></i><span>ULT</span></div></div><b class="score" id="p1Score">0</b>
+      </div>
+      <div class="versus">VS</div>
+      <div class="player-card coral">
+        <b class="score" id="p2Score">0</b><div class="meters"><div class="health"><i id="p2Health"></i></div><div class="ultimate"><i id="p2Ult"></i><span>ULT</span></div></div>
+        <div class="player-info right"><span>玩家二</span><strong id="p2Weapon">脉冲手枪</strong></div><div class="portrait">2</div>
+      </div>
+    </section>
+
+    <section class="arena-wrap">
+      <canvas id="game" width="1200" height="675" aria-label="双人射击游戏画面"></canvas>
+      <div id="startScreen" class="overlay show">
+        <div class="overlay-card">
+          <p class="eyebrow">LOCAL DUEL</p>
+          <h1>抢下武器，<em>击穿对手。</em></h1>
+          <p>玩家一自动锁定对手，玩家二可用鼠标自由瞄准。攻击命中可积攒大招，空投武器各有专属终极效果。</p>
+          <div class="mode-picker" aria-label="玩家二控制方案">
+            <span>控制方案</span>
+            <button class="mode-option active" data-mode="mouse">🎮 + 键盘鼠标</button>
+            <button class="mode-option" data-mode="keyboard">双键盘</button>
+          </div>
+          <div class="controls">
+            <div id="p1Controls"><span class="dot cyan-bg"></span><b>玩家一</b><kbd>左摇杆</kbd> 移动/闪现方向 <kbd>自动</kbd> 瞄准 <kbd>RT</kbd> 射击 <kbd>LT</kbd> 闪现 <kbd>Y</kbd> 大招</div>
+            <div id="p2Controls"><span class="dot coral-bg"></span><b>玩家二</b><kbd>WASD</kbd> 移动 <kbd>鼠标</kbd> 瞄准 <kbd>左键</kbd> 射击 <kbd>右键</kbd> 闪现 <kbd>空格</kbd> 大招</div>
+          </div>
+          <button id="startBtn" class="primary">开始对决 <span>→</span></button>
+        </div>
+      </div>
+      <div id="roundScreen" class="overlay">
+        <div class="result-card"><p id="resultKicker">ROUND OVER</p><h2 id="resultTitle">玩家一获胜</h2><p id="resultSub">准备下一回合</p><button id="nextBtn" class="primary">继续 <span>→</span></button></div>
+      </div>
+    </section>
+
+    <footer>
+      <div><span id="gamepadStatus" class="pad-status">🎮 玩家一：等待手柄</span> · <span id="modeStatus">玩家二：键鼠</span> · <span class="med-text">✚ 补血包恢复 32</span></div>
+      <div class="legend"><span>武器：</span><b>散射霰弹</b><b>穿透激光</b><b>爆破火箭</b><b>减速冰晶</b><b>战术长枪</b></div>
+      <div><kbd>P</kbd> 暂停</div>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
