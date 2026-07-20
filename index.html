@@ -10,7 +10,7 @@
   <main class="shell">
     <header class="topbar">
       <div class="brand"><span class="brand-mark">N/A</span><div><b>霓虹武装</b><small>NEON ARSENAL</small></div></div>
-      <div class="round-label">第 <b id="roundNum">1</b> 回合 · 先胜 3 局</div>
+      <div class="round-center"><div class="round-label">第 <b id="roundNum">1</b> 回合 · 先胜 3 局</div><span id="eventLabel" class="event-label">标准竞技</span></div>
       <button id="soundBtn" class="icon-btn" aria-label="声音开关">♪</button>
     </header>
 
@@ -32,7 +32,7 @@
         <div class="overlay-card">
           <p class="eyebrow">LOCAL DUEL</p>
           <h1>抢下武器，<em>击穿对手。</em></h1>
-          <p>玩家一自动锁定对手，玩家二可用鼠标自由瞄准。攻击命中可积攒大招，空投武器各有专属终极效果。</p>
+          <p>玩家一自动锁定对手，玩家二可用鼠标自由瞄准。每回合规则都会变化，45 秒后决胜风暴开始收缩。</p>
           <div class="mode-picker" aria-label="玩家二控制方案">
             <span>控制方案</span>
             <button class="mode-option active" data-mode="mouse">🎮 + 键盘鼠标</button>
@@ -51,7 +51,7 @@
     </section>
 
     <footer>
-      <div><span id="gamepadStatus" class="pad-status">🎮 玩家一：等待手柄</span> · <span id="modeStatus">玩家二：键鼠</span> · <span class="med-text">✚ 补血包恢复 32</span></div>
+      <div><span id="gamepadStatus" class="pad-status">🎮 玩家一：等待手柄</span> · <span id="modeStatus">玩家二：键鼠</span> · <span class="med-text">✚ 治疗</span> · <span class="shield-text">⬡ 护盾</span></div>
       <div class="legend"><span>武器：</span><b>散射霰弹</b><b>穿透激光</b><b>爆破火箭</b><b>减速冰晶</b><b>战术长枪</b></div>
       <div><kbd>P</kbd> 暂停</div>
     </footer>
