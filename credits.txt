@@ -1,0 +1,5 @@
+FARFIELD / Lost Echoes
+Game reference artwork supplied by the project owner.
+Chinese voices synthesized with Windows System.Speech.
+Music and effects generated with Web Audio.
+Three.js 0.160.1: MIT License, see vendor/THREE-LICENSE.txt.
